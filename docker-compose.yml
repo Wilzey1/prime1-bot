@@ -1,0 +1,7 @@
+services:
+  bot:
+    build: .
+    restart: always
+    env_file: .env
+    volumes:
+      - ./shops.json:/app/shops.json   # правка файлу діє одразу, без перезапуску

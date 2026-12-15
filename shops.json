@@ -1,0 +1,579 @@
+{
+ "categories": {
+  "clothes": {
+   "title": "👗 Одяг",
+   "shops": [
+    {
+     "name": "Adidas",
+     "url": "https://www.adidas.co.uk",
+     "flags": "🇬🇧/🇪🇺",
+     "max": "1500€/£",
+     "days": "1-5"
+    },
+    {
+     "name": "H&M",
+     "url": "https://www2.hm.com/en_gb/",
+     "flags": "🇬🇧/🇪🇺",
+     "max": "300€/£",
+     "days": "1-5"
+    },
+    {
+     "name": "Massimo Dutti",
+     "url": "https://www.massimodutti.com/gb/",
+     "flags": "🇬🇧/🇪🇺",
+     "max": "700€",
+     "days": "25"
+    },
+    {
+     "name": "Nike",
+     "url": "https://www.nike.com/gb/",
+     "flags": "🇬🇧/🇪🇺",
+     "max": "1000€",
+     "days": "30"
+    },
+    {
+     "name": "Gym King",
+     "url": "https://www.gymking.com",
+     "flags": "🇬🇧",
+     "max": "500£",
+     "days": "15"
+    },
+    {
+     "name": "FWRD",
+     "url": "https://www.fwrd.com",
+     "flags": "🇬🇧/🇺🇸",
+     "max": "1500$£",
+     "days": "1-10"
+    },
+    {
+     "name": "Revolve",
+     "url": "https://www.revolve.com",
+     "flags": "🇬🇧/🇺🇸",
+     "max": "1500$£",
+     "days": "1-10"
+    },
+    {
+     "name": "Golden Goose",
+     "url": "https://www.goldengoose.com/us/en",
+     "flags": "🇺🇸",
+     "max": "1500$",
+     "days": "20"
+    },
+    {
+     "name": "Arc'teryx",
+     "url": "https://arcteryx.com/de/de",
+     "flags": "🌍",
+     "max": "1500$",
+     "days": "20"
+    },
+    {
+     "name": "Steve Madden",
+     "url": "https://www.stevemadden.com",
+     "flags": "🇺🇸",
+     "max": "300$",
+     "days": "5"
+    },
+    {
+     "name": "Puma",
+     "url": "https://de.puma.com",
+     "flags": "🌍",
+     "max": "1000$",
+     "days": "25"
+    },
+    {
+     "name": "Gymshark",
+     "url": "https://de.gymshark.com",
+     "flags": "🌍",
+     "max": "1000$",
+     "days": "5"
+    },
+    {
+     "name": "Michael Kors",
+     "url": "https://www.michaelkors.de",
+     "flags": "🌍",
+     "max": "800$",
+     "days": "25"
+    },
+    {
+     "name": "Nordstrom",
+     "url": "https://www.nordstrom.com",
+     "flags": "🇺🇸",
+     "max": "2000$",
+     "days": "25"
+    },
+    {
+     "name": "Tory Burch",
+     "url": "https://www.toryburch.de",
+     "flags": "🌍",
+     "max": "1500$",
+     "days": "25"
+    },
+    {
+     "name": "Victoria's Secret",
+     "url": "https://www.victoriassecret.com",
+     "flags": "🌍",
+     "max": "1000$",
+     "days": "5"
+    },
+    {
+     "name": "Boss",
+     "url": "https://www.hugoboss.com/us/",
+     "flags": "🇺🇸/🇨🇦",
+     "max": "400$",
+     "days": "5"
+    },
+    {
+     "name": "Sweaty Betty",
+     "url": "https://www.sweatybetty.com",
+     "flags": "🇪🇺/🇬🇧",
+     "max": "500€",
+     "days": "14"
+    },
+    {
+     "name": "Lyle & Scott",
+     "url": "https://www.lyleandscott.com",
+     "flags": "🇬🇧/🇩🇪",
+     "max": "600€/£",
+     "days": "10"
+    },
+    {
+     "name": "About You",
+     "url": "https://www.aboutyou.de",
+     "flags": "🇪🇺",
+     "max": "600€",
+     "days": "20"
+    },
+    {
+     "name": "Brooks",
+     "url": "https://www.brooksrunning.de",
+     "flags": "🌍",
+     "max": "800$",
+     "days": "5"
+    },
+    {
+     "name": "Zalando",
+     "url": "https://www.zalando.co.uk",
+     "flags": "🇬🇧/🇪🇺",
+     "max": "900€",
+     "days": "20"
+    },
+    {
+     "name": "Levi's",
+     "url": "https://www.levi.com/DE/de_DE/",
+     "flags": "🌍",
+     "max": "800$",
+     "days": "20"
+    },
+    {
+     "name": "SKIMS",
+     "url": "https://skims.com",
+     "flags": "🇺🇸",
+     "max": "800$",
+     "days": "7"
+    },
+    {
+     "name": "Farfetch",
+     "url": "https://www.farfetch.com/uk/",
+     "flags": "🇬🇧/🇩🇪",
+     "max": "1000£",
+     "days": "30"
+    },
+    {
+     "name": "LFDY",
+     "url": "https://lfdy.com",
+     "flags": "🇪🇺",
+     "max": "600€",
+     "days": "10"
+    },
+    {
+     "name": "Otrium",
+     "url": "https://www.otrium.com",
+     "flags": "🇪🇺",
+     "max": "400€",
+     "days": "7"
+    }
+   ]
+  },
+  "tech": {
+   "title": "💻 Техніка",
+   "shops": [
+    {
+     "name": "Apple",
+     "url": "https://www.apple.com/shop",
+     "flags": "🇨🇦/🇺🇸/🇬🇧",
+     "max": "4000$",
+     "days": "7"
+    },
+    {
+     "name": "Ring",
+     "url": "https://de.ring.com",
+     "flags": "🌍",
+     "max": "800$",
+     "days": "10"
+    },
+    {
+     "name": "Govee",
+     "url": "https://de.govee.com",
+     "flags": "🌍",
+     "max": "600$",
+     "days": "10"
+    },
+    {
+     "name": "Gotrax",
+     "url": "https://www.gotrax.com",
+     "flags": "🇺🇸",
+     "max": "2000$",
+     "days": "10"
+    },
+    {
+     "name": "EcoFlow",
+     "url": "https://eu.ecoflow.com",
+     "flags": "🇪🇺",
+     "max": "1500€",
+     "days": "30"
+    },
+    {
+     "name": "SteelSeries",
+     "url": "https://steelseries.com",
+     "flags": "🇺🇸/🇬🇧",
+     "max": "1500$",
+     "days": "20"
+    },
+    {
+     "name": "Meta",
+     "url": "https://www.meta.com",
+     "flags": "🇬🇧/🇺🇸/🇨🇦",
+     "max": "2000$",
+     "days": "25"
+    },
+    {
+     "name": "Lenovo",
+     "url": "https://www.lenovo.com/de/de/",
+     "flags": "🌍",
+     "max": "2000$",
+     "days": "25"
+    },
+    {
+     "name": "Ekster",
+     "url": "https://www.ekster.com",
+     "flags": "🇬🇧/🇪🇺",
+     "max": "500€",
+     "days": "10"
+    },
+    {
+     "name": "Allpowers",
+     "url": "https://eu.allpowers.com",
+     "flags": "🇪🇺",
+     "max": "600€",
+     "days": "25"
+    },
+    {
+     "name": "Tommee Tippee",
+     "url": "https://www.tommeetippee.com",
+     "flags": "🇬🇧",
+     "max": "600£",
+     "days": "20"
+    },
+    {
+     "name": "eBay",
+     "url": "https://www.ebay.de",
+     "flags": "🌍",
+     "max": "2000$",
+     "days": "25"
+    },
+    {
+     "name": "Cosori",
+     "url": "https://cosori.co.uk/",
+     "flags": "🇬🇧",
+     "max": "800£",
+     "days": "5"
+    },
+    {
+     "name": "Marshall",
+     "url": "https://www.marshallheadphones.com/de/de",
+     "flags": "🌍",
+     "max": "400$",
+     "days": "20"
+    },
+    {
+     "name": "Klarstein",
+     "url": "https://www.klarstein.com/shops/",
+     "flags": "🇪🇺",
+     "max": "600€",
+     "days": "10"
+    },
+    {
+     "name": "Geekom",
+     "url": "https://www.geekom.eu",
+     "flags": "🇪🇺/🇬🇧",
+     "max": "1500€",
+     "days": "20"
+    },
+    {
+     "name": "Corsair",
+     "url": "https://www.corsair.com/uk/en",
+     "flags": "🇪🇺/🇬🇧",
+     "max": "600€",
+     "days": "20"
+    },
+    {
+     "name": "Phrozen",
+     "url": "https://eu.phrozen3d.com/",
+     "flags": "🇪🇺",
+     "max": "500€",
+     "days": "20"
+    },
+    {
+     "name": "Bambu Lab",
+     "url": "https://eu.store.bambulab.com",
+     "flags": "🇪🇺/🇬🇧",
+     "max": "1000€",
+     "days": "20"
+    },
+    {
+     "name": "CLX Gaming",
+     "url": "https://www.clxgaming.com",
+     "flags": "🇺🇸",
+     "max": "2500$",
+     "days": "25"
+    },
+    {
+     "name": "Kaufland",
+     "url": "https://www.kaufland.fr/",
+     "flags": "🇫🇷",
+     "max": "1500€",
+     "days": "20"
+    },
+    {
+     "name": "Jackery",
+     "url": "https://de.jackery.com/",
+     "flags": "🇪🇺",
+     "max": "2000€",
+     "days": "20"
+    },
+    {
+     "name": "Tineco",
+     "url": "https://de-store.tineco.com/en-eu",
+     "flags": "🇪🇺",
+     "max": "1000€",
+     "days": "20"
+    },
+    {
+     "name": "Marstek",
+     "url": "https://marstek.de",
+     "flags": "🇩🇪/🇳🇱",
+     "max": "1000€",
+     "days": "15"
+    },
+    {
+     "name": "OBI",
+     "url": "https://www.obi.de",
+     "flags": "🇩🇪",
+     "max": "800€",
+     "days": "20"
+    },
+    {
+     "name": "Beelink",
+     "url": "https://www.bee-link.com/de",
+     "flags": "🇩🇪",
+     "max": "1500€",
+     "days": "14"
+    },
+    {
+     "name": "Miele",
+     "url": "https://www.miele.de",
+     "flags": "🇩🇪/🇫🇷",
+     "max": "500€",
+     "days": "10"
+    },
+    {
+     "name": "Elegoo",
+     "url": "https://eu.elegoo.com",
+     "flags": "🇩🇪/🇳🇱",
+     "max": "1000€",
+     "days": "12"
+    }
+   ]
+  },
+  "other": {
+   "title": "💎 Ювелірка, косметика та ін.",
+   "shops": [
+    {
+     "name": "FragranceNet",
+     "url": "https://www.fragrancenet.com",
+     "flags": "🇺🇸/🇨🇦",
+     "max": "800$",
+     "days": "10"
+    },
+    {
+     "name": "Byredo",
+     "url": "https://www.byredo.com",
+     "flags": "🇪🇺",
+     "max": "1000€",
+     "days": "21"
+    },
+    {
+     "name": "Rafinad",
+     "url": "https://www.rafinadparfumerie.com/de",
+     "flags": "🇪🇺",
+     "max": "250€",
+     "days": "14"
+    },
+    {
+     "name": "Cosmetify",
+     "url": "https://www.cosmetify.com",
+     "flags": "🇪🇺/🇬🇧",
+     "max": "450€",
+     "days": "21"
+    },
+    {
+     "name": "Casio",
+     "url": "https://www.casio.com/uk/",
+     "flags": "🇪🇺/🇬🇧",
+     "max": "450€",
+     "days": "21"
+    },
+    {
+     "name": "Zwilling",
+     "url": "https://www.zwilling.com/de/",
+     "flags": "🇩🇪",
+     "max": "1000€",
+     "days": "14"
+    },
+    {
+     "name": "People's Jewellery",
+     "url": "https://www.peoplesjewellers.com",
+     "flags": "🇺🇸/🇨🇦",
+     "max": "1000$",
+     "days": "17"
+    },
+    {
+     "name": "Samsonite",
+     "url": "https://www.samsonite.de",
+     "flags": "🌍",
+     "max": "1000$",
+     "days": "20"
+    },
+    {
+     "name": "Rimowa",
+     "url": "https://www.rimowa.com/de/en",
+     "flags": "🌍",
+     "max": "1000$",
+     "days": "20"
+    },
+    {
+     "name": "Swarovski",
+     "url": "https://www.swarovski.com/de-DE/",
+     "flags": "🌍",
+     "max": "400€",
+     "days": "5"
+    },
+    {
+     "name": "AutoZone",
+     "url": "https://www.autozone.com",
+     "flags": "🇨🇦/🇺🇸",
+     "max": "400$",
+     "days": "10"
+    },
+    {
+     "name": "Travelpro",
+     "url": "https://travelpro.com",
+     "flags": "🇨🇦/🇺🇸",
+     "max": "1000$",
+     "days": "14"
+    },
+    {
+     "name": "JEGS",
+     "url": "https://www.jegs.com",
+     "flags": "🌍",
+     "max": "500€",
+     "days": "14"
+    },
+    {
+     "name": "Ancient Nutrition",
+     "url": "https://ancientnutrition.com",
+     "flags": "🇺🇸",
+     "max": "600$",
+     "days": "14"
+    },
+    {
+     "name": "iHerb",
+     "url": "https://de.iherb.com",
+     "flags": "🌍",
+     "max": "600$",
+     "days": "1-3"
+    },
+    {
+     "name": "Fenty Beauty",
+     "url": "https://www.fentybeauty.com/uk",
+     "flags": "🇬🇧",
+     "max": "800£",
+     "days": "10"
+    },
+    {
+     "name": "Space NK",
+     "url": "https://www.spacenk.com",
+     "flags": "🇬🇧/🇪🇺",
+     "max": "500€",
+     "days": "20"
+    },
+    {
+     "name": "Nectar",
+     "url": "https://www.nectarsleep.com",
+     "flags": "🇺🇸",
+     "max": "4000$",
+     "days": "5"
+    },
+    {
+     "name": "Stanley",
+     "url": "https://eu.stanley1913.com/",
+     "flags": "🇪🇺",
+     "max": "300€",
+     "days": "10"
+    },
+    {
+     "name": "Freeman",
+     "url": "https://www.freemanbeauty.co.uk",
+     "flags": "🇬🇧",
+     "max": "500£",
+     "days": "7"
+    },
+    {
+     "name": "Ofir Beauty",
+     "url": "https://ofirbeauty.com/collections/shop-all",
+     "flags": "🇺🇸",
+     "max": "600$",
+     "days": "10"
+    },
+    {
+     "name": "Parfumerie",
+     "url": "https://parfumerie.nl",
+     "flags": "🇳🇱",
+     "max": "600€",
+     "days": "20"
+    },
+    {
+     "name": "Dermalogica",
+     "url": "https://www.dermalogica.com",
+     "flags": "🇺🇸/🇬🇧",
+     "max": "500$",
+     "days": "12"
+    },
+    {
+     "name": "IS Clinical",
+     "url": "https://www.isclinical.com",
+     "flags": "🇬🇧/🇺🇸",
+     "max": "400$",
+     "days": "12"
+    },
+    {
+     "name": "JB Tools",
+     "url": "https://www.jbtools.com",
+     "flags": "🇺🇸",
+     "max": "1000$",
+     "days": "14"
+    }
+   ]
+  }
+ }
+}
