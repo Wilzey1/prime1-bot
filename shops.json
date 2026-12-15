@@ -574,6 +574,18 @@
      "days": "14"
     }
    ]
+  },
+  "amazon": {
+   "title": "📦 Amazon",
+   "shops": [
+    {
+     "name": "Amazon",
+     "url": "https://www.amazon.com",
+     "flags": "🇺🇸",
+     "max": "10000$",
+     "days": "7"
+    }
+   ]
   }
  }
 }

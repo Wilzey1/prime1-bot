@@ -59,12 +59,12 @@ def order_kb() -> InlineKeyboardMarkup:
 def format_shop(s: dict) -> str:
     label = f"<b>{e(s['name'])}</b>"
     name = f'<a href="{e(s["url"])}">{label}</a>' if s.get("url") else label
-    parts = [p for p in (s.get("flags"), f"до {e(s['max'])}" if s.get("max") else "", f"{e(s['days'])} дн." if s.get("days") else "") if p]
+    parts = [p for p in (s.get("flags"), e(s["max"]) if s.get("max") else "", f"{e(s['days'])} дн." if s.get("days") else "") if p]
     return f"▪️ {name}\n    {' · '.join(parts)}"
 
 
 def chunks(title: str, shops: list[dict], limit: int = 3800) -> list[str]:
-    out, cur = [], f"<b>{e(title)}</b>\n<i>🌍 — весь світ · «до» — максимальна сума замовлення</i>\n"
+    out, cur = [], f"<b>{e(title)}</b>\n<i>🌍 — весь світ · сума — максимальна сума замовлення</i>\n"
     for s in shops:
         line = "\n\n" + format_shop(s)
         if len(cur) + len(line) > limit:
